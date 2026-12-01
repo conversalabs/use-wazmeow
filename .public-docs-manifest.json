@@ -6,7 +6,7 @@
     "api/events-llm.txt": "148446812849b589650b23b0e6fcabea33d9edaeb69b5006a27873b57b4445bb",
     "api/llm.txt": "ff328c39508a2078e329be3153fccc38f62a6c6181bf8cae8dc27ad2d96ea33a",
     "api/network-route-llm.txt": "41689225680d150f99b0017d1fe147e7a91fce5a7ae24293d19d480ab04c3f66",
-    "api/spec.yml": "882715eaa8287d5099907d7e28f6ab54329e3772c8391510ef397663c9344bc3",
+    "api/spec.yml": "00820b4e607ebbe9ce59f852f09c57b2c69ed4faf818d0426e9c56e0fc2aa60d",
     "api/swagger.json": "9034cb6c6a092e73d3d4577cb90492cd4b5611d7ed6f6c5d858d1cb4c123b937",
     "api/swagger.yaml": "f67b98b189fdf3dc7aa9b60b93179566a9bbc2c838e9377fa1d5ccbefd4d6250",
     "docs/CONFIGURATION.md": "8b7d90caad094248bcd97ea22c6cb400a844215a12d0564d2e3706b060d01956",
@@ -29,6 +29,6 @@
   },
   "public_repository": "conversalabs/use-wazmeow",
   "schema": 1,
-  "source_commit": "c3638b49151f2cfba8e9c27154858c6e8f6863e5",
+  "source_commit": "b7310e03f97e0a16322586d8a7d0a1b9979c5217",
   "version": "2.6.0"
 }
