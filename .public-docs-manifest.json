@@ -1,17 +1,17 @@
 {
   "brand": "wazmeow",
   "files": {
-    "README.md": "3a10aa7f0ff69b97c460e08156a43cfbcef1d92f6729eeeeb31d1bc42d3c264b",
+    "README.md": "32bc622b9d6065d4c0d6bb28915083b2e185b6cb490d840f31db4ddcce3a4855",
     "api/connector-llm.txt": "d6f0e9cf61acd27add3e910da11306b6119203fb556ae109844a12222dde08e2",
     "api/events-llm.txt": "148446812849b589650b23b0e6fcabea33d9edaeb69b5006a27873b57b4445bb",
     "api/llm.txt": "845669c5d8221022fde0dac70391cfb5d145cd8bed87929cddd7b286db0a750d",
     "api/network-route-llm.txt": "41689225680d150f99b0017d1fe147e7a91fce5a7ae24293d19d480ab04c3f66",
-    "api/spec.yml": "cbed8d18362bf5927dca39df18f214445a7d476d5e1d1c554c28e2c20332d911",
-    "api/swagger.json": "db01d16e50860525235bf35a1c7ce3af745848878b0b40cc449a3cc26c35b195",
-    "api/swagger.yaml": "93c0a0ee1c95bc6869f5e83d8a413deb1b4c3beca0ffbc901ce3933e4794403e",
-    "docs/CONFIGURATION.md": "c84624dfa18c827c459233fe68d94bab66aa9fd4d9e615775ac0cf941f8f58ac",
+    "api/spec.yml": "5463f1c131c97ea4075fba04be1c4251db17a1e4f8df6c1aca71e39c4213d1c5",
+    "api/swagger.json": "91632808abb0da29460e8af85512d37e7ed8f2d4d8d13028609b04d5a8c8026d",
+    "api/swagger.yaml": "bda542264dcf9e8ec4a3c01047cac0447047c9c1d5fbfb21dd26e7c881e21744",
+    "docs/CONFIGURATION.md": "62deaff2e9585ed8023e2616ef453f87fc20e2326f4f90f883944f11f27addb1",
     "docs/INDEX.md": "1d1c49d6b2176fedf69e2bd7837cf6f6706aee20709879e4439cffdaf286cc6d",
-    "docs/INSTALL.md": "5b8f4f110c3d1362140a1ecdf45126492be3de28198f477d8fdc7dde8fa1f022",
+    "docs/INSTALL.md": "bfb972e29eed455dab5e3208b27160403025f89afbc7146ea535cbe9d870a8cc",
     "docs/call-audio-implementation-guide.md": "c31c1e8cfa1d48935ba706384eedcc1d25d6e6d414ece1d9156aca64c14625fb",
     "docs/call-video-guide.md": "544d579217f2d38d947a16282e0e1c4413ab41b155bcd6b35cd4ab4e7f69ff8a",
     "docs/calls-media-install.md": "645c9477ec30f942d188512e5279d3b2449ee8eb13a7bc6430bad21bf1ffe0ec",
@@ -29,6 +29,6 @@
   },
   "public_repository": "conversalabs/use-wazmeow",
   "schema": 1,
-  "source_commit": "44dd3e82fccda073086c8d7cc46dc8a494f90ead",
-  "version": "2.7.0"
+  "source_commit": "b37b416f223ef51df9d973613b1541ed56a7c2ef",
+  "version": "2.7.1"
 }
