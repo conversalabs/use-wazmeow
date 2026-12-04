@@ -1199,6 +1199,6 @@ aws s3 ls s3://wazmeow-media/
 
 ---
 
-**Versão do Guia**: 2.7.2 <!-- x-release-please-version -->
+**Versão do Guia**: 2.7.3 <!-- x-release-please-version -->
 
 **Última Atualização**: 2026-11-21
