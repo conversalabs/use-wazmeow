@@ -4,9 +4,9 @@
     "README.md": "aa14ee373a0d3df33815d75d9b640814840d3c296ccda4ed8fe3a44b133c3c6f",
     "api/connector-llm.txt": "d6f0e9cf61acd27add3e910da11306b6119203fb556ae109844a12222dde08e2",
     "api/events-llm.txt": "148446812849b589650b23b0e6fcabea33d9edaeb69b5006a27873b57b4445bb",
-    "api/llm.txt": "845669c5d8221022fde0dac70391cfb5d145cd8bed87929cddd7b286db0a750d",
+    "api/llm.txt": "cb7db1584ac42bb6045c0e057ba9db45a0c9056b9c21ef020d9f157c6dab9a3e",
     "api/network-route-llm.txt": "41689225680d150f99b0017d1fe147e7a91fce5a7ae24293d19d480ab04c3f66",
-    "api/spec.yml": "180ed2f7942f20d8048cc8eab539359bb9370893c1b20d08264d841c4abdbd71",
+    "api/spec.yml": "ffc10e2b12254ad794c8e38a6d7fc8a6334ba53030cfeaa24674ca2161fca553",
     "api/swagger.json": "2c2bf429c3f7cab3ac005a1bd8bcee1123166edba472766f5cf9f47a5826d430",
     "api/swagger.yaml": "fc2d0443e79562ce34d9a6c60fb071779c86f4ecfa9c5941031a6015908af499",
     "docs/CONFIGURATION.md": "e1679249273914e63c10c95e3d0c8131cdd29e774a25f6b1a363ff85bd9e5bb1",
@@ -21,7 +21,7 @@
     "docs/network-route.md": "179d3ab9640e071fd25a409e540b9ad7e9afeffe7285bf70ac16b5d4709fe1cb",
     "docs/passkey-integration.md": "0590664e7a8ee2bc2e5999dfe8dee806b1e062307e547458d9909d1cdcb32ee3",
     "docs/session-import.md": "4a0e40cd7003efe2f47f5249551788367e651b15caa572f46c6701e134a15622",
-    "docs/webhook-events.md": "c5073324151d46e5366f1688534e7803f3fd708aea716ee2a34558aaa3406195",
+    "docs/webhook-events.md": "5a543ea0307cb17d8eb44dd185b1d54afbf195b0189d9f8e477629391b8c3ca8",
     "docs/whatsapp-web-call-integration.md": "35ff2186a2991d3a75da32466e6f8431c8f8e7609eee2adf037039844aa9a726",
     "install.bat": "774e6e0e9d1ce6b834f8b282ffb7df926adad7aa268e16f5b0c6111cd269e601",
     "install.sh": "58beb760f6684ca5ff7861b872e3e4343da507f56207d65799b7b2b3e0835a41",
@@ -29,6 +29,6 @@
   },
   "public_repository": "conversalabs/use-wazmeow",
   "schema": 1,
-  "source_commit": "14c8bffe39493aec3324e640bcf4235e15dd3186",
+  "source_commit": "ec1d68540021738e9ff7643fe098424ecd48a6e7",
   "version": "2.7.3"
 }
