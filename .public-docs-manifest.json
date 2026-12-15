@@ -6,9 +6,9 @@
     "api/events-llm.txt": "148446812849b589650b23b0e6fcabea33d9edaeb69b5006a27873b57b4445bb",
     "api/llm.txt": "cb7db1584ac42bb6045c0e057ba9db45a0c9056b9c21ef020d9f157c6dab9a3e",
     "api/network-route-llm.txt": "41689225680d150f99b0017d1fe147e7a91fce5a7ae24293d19d480ab04c3f66",
-    "api/spec.yml": "27dd8a881e5013b37b4e531b330e63538af8322a856a2fe71bbb32aba5d54e93",
-    "api/swagger.json": "e24599fb1c1a6d2a570fe619d7f9670e8d62093fc679b197569d48c42cc1a1dc",
-    "api/swagger.yaml": "6e71745ec9594d2ac282c67ee5e823b1c866b45e566676dd2739af153c721a3d",
+    "api/spec.yml": "3cd31e3e691aa819be7ae8420b47930314eb797c429e800b362fe98f6e2c2d4e",
+    "api/swagger.json": "950f7ba00229d5a592113c029da6f13bfda35447f1865fe700d5e18e1732de6b",
+    "api/swagger.yaml": "56cf539aaec2a73168d01728132470596deec3d2c6fdb7d9f73260eeb5d62dcd",
     "docs/CONFIGURATION.md": "6411493eef4344811f413353d16a003ca2515ce5b84f71b64a53600649f36ad3",
     "docs/INDEX.md": "1d1c49d6b2176fedf69e2bd7837cf6f6706aee20709879e4439cffdaf286cc6d",
     "docs/INSTALL.md": "fe879c0f97dbda3affe7e6d61e3d803534c0cace570e6596369582bc764051fb",
@@ -29,6 +29,6 @@
   },
   "public_repository": "conversalabs/use-wazmeow",
   "schema": 1,
-  "source_commit": "2b52732e202c02af082c56fe517c921594009719",
+  "source_commit": "e1aa2bd6e01570dbf4309546f3d91e872eb6959f",
   "version": "2.7.4"
 }
